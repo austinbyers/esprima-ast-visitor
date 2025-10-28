@@ -54,6 +54,15 @@ node.dict()      # Transform Node back into an AST dictionary
 node.traverse()  # Pre-order traversal of this node and its children (which may also be Node objects)
 ```
 
+## When use python based esprima
+
+```python
+import esprima
+nodeDicts = esprima.parseScript(js_code).toDict() # use esprima to reslove
+program = objectify(nodeDicts)
+program.traverse() 
+```
+
 ## A Complete Example
 Suppose we want to traverse the following JS code:
 

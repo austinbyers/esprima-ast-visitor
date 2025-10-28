@@ -295,3 +295,39 @@ class NewExpression(Node):
 class SequenceExpression(Node):
     @property
     def fields(self): return ['expressions']
+
+# 20251028 - new Expression and Elements ... etc 
+
+class ArrowFunctionExpression(Node):
+    @property
+    def fields(self): return ['params','body']
+
+class TemplateLiteral(Node):
+    @property
+    def fields(self): return ['quasis','expressions']
+
+class TemplateElement(Node):
+    @property
+    def fields(self): return ['value']
+
+# es2025
+
+class ImportDeclaration(Node):
+    @property
+    def fields(self): return ['attributes']
+
+class ExportAllDeclaration(Node):
+    @property
+    def fields(self): return ['attributes']
+
+class ExportNamedDeclaration(Node):
+    @property
+    def fields(self): return ['attributes']
+
+class ImportAttribute(Node):
+    @property
+    def fields(self): return ['key', 'value']
+
+class ImportExpression(Node):
+    @property
+    def fields(self): return ['options']
